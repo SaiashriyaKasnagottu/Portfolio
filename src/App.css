@@ -1,38 +1,207 @@
+* {
+  margin: 0px;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  background: transparent;
+  font-family: 'Poppins', sans-serif;
+  color:white;
+}
+::-webkit-scrollbar {
+  display: none;
+}
+html {
+  scroll-behavior: smooth;
+}
+
 .App {
-  text-align: center;
+  background-color: rgb(62, 59, 57);
 }
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
+.App-header{
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+    background: rgb(62, 59, 57);
+    display: flex;
+    height: 5rem;
+    justify-content: space-between;
+    margin: 0 auto;
+    max-width: 75rem;
+    padding: 1rem 2rem;
+    position: sticky;
+    top: 0;
+    width: 100vw;
+    z-index: 2;
+}
+.Intro{
+  color:white;
+  height: calc(100vh - 4rem);
+  margin: 0 auto;
+  max-width: 75rem;
+  overflow: hidden;
+  position: relative;
+  width: 100vw;
+}
+.Introduction {
+    display: flex;
+    flex-direction: column;
+    font-size: 3rem;
+    font-weight: 600;
+    height: 100vh;
+    justify-content: center;
+    padding: 2rem;
+    width: 100vw;
+    margin: 10px;
+}
+.Intro-greeting{
+  font-weight: 100;
+  font-size: 1.75rem;
+}
+.Intro-name{
+  color: #fcff64;
+}
+.Intro-description{
+  font-size: small;
+  font-weight: 300;
+  letter-spacing: 1px;
+  margin-top: 15px;
+}
+.btn{
+  color:black;
+  background: #fff;
+    border: none;
+    border-radius: 2rem;
+    margin: 1rem 0;
+    padding: .75rem 1.5rem;
+}
+.active {
+    border-bottom: 3px solid #9acd32;
+    color: #ff0;
+    padding-bottom: .5rem;
+}
+.Menu-link{
+  cursor: pointer;
+  margin: 1rem;
+}
+.Skills {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 0 auto;
+    max-width: 65rem;
+    overflow: hidden;
+    text-align: center;
+    width: 100vw;
+}
+.Skills-title {
+    font-size: 3rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    padding-top: 3rem;
+}
+.Skills-desc {
+    font-size: 1rem;
+    font-weight: 300;
+    max-width: 50rem;
+    padding: 0 2rem;
+}
+.skillBars {
+    margin: 1.5rem;
+    max-width: 90%;
+    text-align: left;
+    width: 100vw;
+}
+
+.skillBar {
+    background: #323232;
+    border-radius: .5rem;
+    display: flex;
+    margin: 1rem;
+    padding: 1.5rem 2rem;
+}
+.Skill-text {
+    font-size: 1rem;
+    font-weight: 200;
+}
+.Projects {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 0 auto;
+    max-width: 65rem;
+    overflow: hidden;
+    text-align: center;
+    width: 100vw;
+}
+.Projects-title {
+    font-size: 3rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    padding-top: 3rem;
+}
+.Project-Bars {
+    margin: 1.5rem;
+    max-width: 90%;
+    text-align: left;
+    width: 100vw;
+}
+.Project-Bar {
+    background: #323232;
+    border-radius: .5rem;
+    display: flex;
+    margin: 1rem;
+    padding: 1.5rem 2rem;
+}
+.Project-info {
+    font-size: 1rem;
+    font-weight: 200;
+}
+.contactPage {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 0 auto;
+    max-width: 60rem;
+    min-height: calc(100vh - 4rem);
+    text-align: center;
+    width: 100vw;
+    color:white;
+}
+.contactPageTitle {
+    font-size: 3rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+.ContactForm {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 1rem;
+    max-width: 60rem;
+    width: 90vw;
+}
+.ContactInput, .ContactButton  {
+    border: none;
+    border-radius: .5rem;
+}
+.ContactInput{
+    background: #282828;
+    color: #fff;
+    font-size: medium;
+    margin: .5rem;
+    max-width: 40rem;
+    padding: .5rem 1rem;
+    width: 100%;
+}
+.Footer{
+  align-items: center;
   color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+  display:flex;
+  font-size:small;
+  font-weight:300;
+  height: 4rem;
+  width:100vw;
+  justify-content: center;
+  background-color: #282828;
 }
